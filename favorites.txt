@@ -1,10 +1,7 @@
-<<<<<<< HEAD
 Banana cake
 Coconut Biscuits
 Caramel Popcorn
-=======
 Prestige
 Se7en
 Jumanji
 Oppenheimer
->>>>>>> movies
